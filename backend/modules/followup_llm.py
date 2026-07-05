@@ -1,7 +1,7 @@
 from groq import Groq
 
 client = Groq(
-    api_key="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"
+    api_key="API_KEY"
 )
 
 MODEL_NAME = "llama-3.1-8b-instant"
