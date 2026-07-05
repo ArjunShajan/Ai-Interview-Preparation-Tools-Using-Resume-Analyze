@@ -1,6 +1,6 @@
 from groq import Groq
 
-client = Groq(api_key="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")  # Replace with your actual key
+client = Groq(api_key="API_KEY")  # Replace with your actual key
 
 
 def call_llm(prompt, max_tokens=300):
