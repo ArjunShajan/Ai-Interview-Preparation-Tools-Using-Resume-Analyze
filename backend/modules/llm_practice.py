@@ -1,7 +1,7 @@
 from groq import Groq
 import json, re
 
-client = Groq(api_key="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")
+client = Groq(api_key="API_KEY")
 
 
 def call_llm(prompt, max_tokens=300):
